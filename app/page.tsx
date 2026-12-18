@@ -54,7 +54,7 @@ export default function HomePage() {
                 <div className="inline-flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-purple-400/35 bg-purple-500/15 px-3.5 py-1 text-xs font-semibold text-[#E9D5FF] backdrop-blur-md">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#A855F7] shadow-[0_0_8px_rgba(168,85,247,0.9)]" />
-                    Local-first AppSec CLI
+                    Free &amp; Open-Source · No code uploaded
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 font-mono text-xs font-medium text-[#C4B5FD] backdrop-blur-md">
                     Apache-2.0
@@ -62,22 +62,16 @@ export default function HomePage() {
                 </div>
 
                 <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-4xl lg:text-[2.85rem] lg:leading-[1.12]">
-                  One command.{" "}
+                  Before you ship your app,{" "}
                   <span className="bg-gradient-to-r from-[#C4B5FD] via-[#A855F7] to-white bg-clip-text text-transparent">
-                    Cross-engine attack chains.
-                  </span>{" "}
-                  100% local.
+                    check if it&apos;s safe.
+                  </span>
                 </h1>
 
                 <p className="mt-5 max-w-xl text-base leading-relaxed text-[#A1A1AA] sm:text-lg">
-                  GhostPatch runs its built-in scanner alongside{" "}
-                  <span className="font-medium text-[#F8FAFC]">Semgrep</span>,{" "}
-                  <span className="font-medium text-[#F8FAFC]">Gitleaks</span>,
-                  and{" "}
-                  <span className="font-medium text-[#F8FAFC]">Trivy</span> in
-                  parallel—linking isolated bugs into prioritized attack chains
-                  and proposing safe JS/TS auto-patches without sending a single
-                  line of code off your machine.
+                  One command scans your codebase for leaked API keys, hidden
+                  vulnerabilities, and risky bugs—entirely on your laptop. Your
+                  code never leaves your machine.
                 </p>
 
                 {/* Copy-paste Command Box */}
@@ -241,6 +235,10 @@ export default function HomePage() {
                     </div>
                   </div>
                 </div>
+                <p className="mt-3 text-center text-xs text-[#A1A1AA] lg:text-left">
+                  Runs Gitleaks, Trivy &amp; Semgrep locally to find real
+                  exploit paths, not just noisy warnings.
+                </p>
               </div>
             </div>
           </div>
